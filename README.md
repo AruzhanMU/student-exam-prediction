@@ -2,6 +2,8 @@
 
 **Student:** Uzbekbayeva Aruzhan
 
+**Online app:** https://student-exam-prediction-aruzhan.streamlit.app/
+
 A small Streamlit application that predicts whether a student will **pass the final exam** or not.
 It uses the **Random Forest** model that I trained in Lab Work 3-5 on my own dataset from Lab Work 1.
 The full work (training, model selection, saving, tests, screenshots and conclusion) is in `training.ipynb`.
@@ -21,7 +23,10 @@ The full work (training, model selection, saving, tests, screenshots and conclus
 
 ## How to run the application
 
-Open a terminal in this folder and run:
+The easiest way is to open the online version: https://student-exam-prediction-aruzhan.streamlit.app/
+(if the app was sleeping, click the button to wake it up and wait about 30 seconds).
+
+To run it on your own computer, open a terminal in this folder and run:
 
 ```
 pip install -r requirements.txt
