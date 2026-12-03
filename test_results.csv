@@ -1,0 +1,9 @@
+Test,Input case,Input values,Prediction / system response
+1,Typical strong student,"attendance=91.5, hours=13.5, GPA=3.55, assignments=9, mode=Tutor","PASS, probability of passing = 100%"
+2,Typical weak student,"attendance=52.0, hours=3.5, GPA=2.0, assignments=3, mode=Self-study","FAIL, probability of passing = 0%"
+3,Borderline (average) student,"attendance=72.0, hours=7.5, GPA=2.7, assignments=6, mode=Group","PASS, probability of passing = 81%"
+4,"Mixed: low attendance, but high GPA and many study hours","attendance=45.0, hours=15.0, GPA=3.8, assignments=4, mode=Group","FAIL, probability of passing = 43%"
+5,Upper boundary values,"attendance=100.0, hours=25.0, GPA=4.0, assignments=10, mode=Tutor","PASS, probability of passing = 100% (+ note: values outside the dataset range)"
+6,Lower boundary values,"attendance=0.0, hours=0.0, GPA=0.0, assignments=0, mode=Self-study","FAIL, probability of passing = 0% (+ note: values outside the dataset range)"
+7,Invalid: attendance above 100 and negative hours,"attendance=120.0, hours=-5.0, GPA=3.0, assignments=7, mode=Group","Rejected, no prediction. Errors: Attendance rate must be between 0 and 100 %. You entered 120. Self-study hours per week must be between 0 and 60. You entered -5."
+8,Invalid: GPA above 4.0 and 12 assignments out of 10,"attendance=80.0, hours=9.0, GPA=4.5, assignments=12, mode=Self-study","Rejected, no prediction. Errors: GPA must be between 0.00 and 4.00. You entered 4.5. Completed assignments must be between 0 and 10. You entered 12."
